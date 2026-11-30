@@ -95,7 +95,11 @@ Die Zweipunktregelung ist robust, aber schaltet nur an/aus. Heute schließen wir
 - Rückkopplung: Messgröße $y_m$ zurück zur Summationsstelle
 - Ausgang: Zeitverlauf-Plot von $w$, $y_m$ und $e$
 
+---
+
 ![](images/Konstantlichtregelung_nur_p.png)
+
+--- 
 
 **Aufgaben:**
 - Welche Komponenten aus dem RA-Schema (Kap. 1.2) werden durch welche Bausteine dargestellt?
@@ -200,7 +204,11 @@ def regler (e, letzte_drehzahl):
 - Strecke: Integralglied (Füllstand = Integral des Netto-Zuflusses; Anfangswert = 10 l)
 - Ausgang: Zeitverlauf von $w$ und Füllstand
 
+---
+
 ![](images/demo_watertank.png)
+
+---
 
 **Aufgaben:**
 - Starten Sie mit reinem P-Regler ($K_I = 0$, $K_D = 0$): Gibt es eine bleibende Regelabweichung?
